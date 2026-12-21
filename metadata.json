@@ -1,0 +1,6 @@
+{
+  "name": "Apex Drift",
+  "description": "High-speed arcade highway racing game with dynamic curving tracks, near-miss combos, nitro boosts, unlockable cars, and multiple environments.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

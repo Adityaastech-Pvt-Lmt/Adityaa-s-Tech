@@ -1,0 +1,62 @@
+<resources>
+    <string name="app_name">Apex Drift</string>
+    <string name="title_apex">APEX</string>
+    <string name="title_drift">DRIFT</string>
+    <string name="subtitle_home">HIGHWAY ARCADE RACING</string>
+    <string name="action_play">RACE NOW</string>
+    <string name="action_garage">GARAGE</string>
+    <string name="action_settings">SETTINGS</string>
+    <string name="action_records">RECORDS</string>
+    <string name="action_resume">RESUME</string>
+    <string name="action_restart">RESTART</string>
+    <string name="action_race_again">RACE AGAIN</string>
+    <string name="action_home">HOME</string>
+    <string name="action_equip">SELECT</string>
+    <string name="action_equipped">SELECTED</string>
+    <string name="action_unlock_format">UNLOCK · %1$d</string>
+    <string name="action_back">Back</string>
+    <string name="action_pause">Pause</string>
+    <string name="action_mute">Toggle sound</string>
+    <string name="action_nitro">NITRO</string>
+    <string name="action_steer_left">Steer left</string>
+    <string name="action_steer_right">Steer right</string>
+
+    <string name="mode_endless">ENDLESS</string>
+    <string name="mode_time_attack">TIME ATTACK</string>
+
+    <string name="track_coastal">COASTAL</string>
+    <string name="track_alpine">ALPINE</string>
+    <string name="track_tokyo">TOKYO</string>
+
+    <string name="label_best">BEST</string>
+    <string name="label_coins">COINS</string>
+    <string name="label_score">SCORE</string>
+    <string name="label_distance">DISTANCE</string>
+    <string name="label_top_speed">TOP SPEED</string>
+    <string name="label_near_misses">NEAR MISSES</string>
+    <string name="label_coins_earned">EARNED</string>
+    <string name="label_speed_unit">KM/H</string>
+    <string name="label_new_best">NEW BEST</string>
+    <string name="label_paused">PAUSED</string>
+    <string name="label_race_over">FINISH</string>
+    <string name="label_time_up">TIME UP</string>
+    <string name="label_wrecked">WRECKED</string>
+    <string name="label_speed_stat">TOP SPEED</string>
+    <string name="label_handling_stat">HANDLING</string>
+    <string name="label_nitro_stat">NITRO</string>
+    <string name="label_select_track">SELECT TRACK</string>
+    <string name="label_select_mode">GAME MODE</string>
+    <string name="label_garage_title">GARAGE</string>
+    <string name="label_sound">Sound Effects</string>
+    <string name="label_haptics">Haptic Feedback</string>
+    <string name="label_steering_mode">Steering Control</string>
+    <string name="steering_touch_drag">Touch &amp; Drag</string>
+    <string name="steering_tilt">Tilt Phone</string>
+    <string name="label_recent_records">BEST RUNS</string>
+    <string name="empty_records">Complete a race to log your top runs.</string>
+    <string name="hint_controls">Tap or drag road to steer · Hold NITRO to boost</string>
+    <string name="hint_not_enough_coins">Race to earn more coins</string>
+    <string name="cd_hero_background">Crimson supercar racing on a dusk coastal highway</string>
+    <string name="cd_car_preview">Selected racing car preview</string>
+    <string name="cd_armor_pip">Armor integrity</string>
+</resources>
